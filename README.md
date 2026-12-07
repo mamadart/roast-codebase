@@ -1,0 +1,1 @@
+# One Line, No Mercy: Roast Your Codebase — Entry for make.fun bounty https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2 — $2, 5 places, max 180 chars, ends Mon 7 Dec 2026 3:50 PM UTC. See entry.txt.
